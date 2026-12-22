@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DinoMuseum — музей динозавров</title>
+  <meta name="description" content="Веб-версия DinoMuseum: учёт экспонатов, планирование экскурсий, персонал и отчёты музея динозавров.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🦖</text></svg>">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="logo-box">🦖</div>
+        <div class="brand-text">
+          <div class="brand-name">DinoMuseum</div>
+          <div class="brand-sub">Учет и Экскурсии</div>
+        </div>
+      </div>
+
+      <nav class="sidebar-nav" aria-label="Разделы музея">
+        <a class="nav-btn" href="#/" data-nav="home">🏠 Главная</a>
+        <a class="nav-btn" href="#/exhibits" data-nav="exhibits">🦴 Экспонаты</a>
+        <a class="nav-btn" href="#/tours" data-nav="tours">📅 Экскурсии</a>
+        <a class="nav-btn" href="#/staff" data-nav="staff">👥 Персонал</a>
+        <a class="nav-btn" href="#/reports" data-nav="reports">📊 Отчеты</a>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="version-label">Версия системы</div>
+        <div class="version-value">v2.0.0 • Веб-версия</div>
+        <div class="storage-mode" id="storage-mode">…</div>
+        <button type="button" class="reset-btn" id="reset-data" title="Сбросить данные к исходным">↺ Сбросить данные</button>
+      </div>
+    </aside>
+
+    <main class="main">
+      <div id="page"><div class="loading">Загрузка…</div></div>
+    </main>
+  </div>
+
+  <div id="modal-root"></div>
+  <div id="toast-root" aria-live="polite"></div>
+
+  <script src="js/util.js"></script>
+  <script src="js/seed.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/views/home.js"></script>
+  <script src="js/views/exhibits.js"></script>
+  <script src="js/views/tours.js"></script>
+  <script src="js/views/staff.js"></script>
+  <script src="js/views/reports.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

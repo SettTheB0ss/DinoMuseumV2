@@ -1,0 +1,13 @@
+{
+  "name": "dinomuseum-web",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Веб-версия DinoMuseum — учёт экспонатов, экскурсий и персонала музея динозавров",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

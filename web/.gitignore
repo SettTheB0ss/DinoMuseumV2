@@ -1,0 +1,4 @@
+# Данные сервера создаются при первом запуске (см. server.js)
+data.json
+data.json.tmp
+node_modules/
